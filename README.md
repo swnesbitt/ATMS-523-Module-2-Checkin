@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/p9TKJWzX)
 # ATMS 523 Module 1 template repository
 
 A GitHub template repository for short exercises on **xarray** with a small, cloud-hosted climate dataset.  
@@ -7,10 +8,10 @@ The included notebook loads *NOAA OISST v2.1 (daily sea surface temperature)* fr
 
 ## Quick start (local)
 
-1. **Create env** (Conda or mamba recommended):
+1. **Create env** (Conda recommended):
    ```bash
-   mamba env create --prefix $HOME/envs/xarray-climate -f environment.yml
-   mamba activate $HOME/envs/xarray-climate
+   conda env create -f environment.yml
+   conda activate xarray-climate
    ```
    or with pip:
    ```bash
